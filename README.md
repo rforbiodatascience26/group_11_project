@@ -22,7 +22,7 @@ tidyverse-based project structure from the course.
 
 ## Presentation
 
-<https://raw.githack.com/><org>/<repo>/main/doc/presentation.html
+<https://raw.githack.com/rforbiodatascience26/group_11_project/main/doc/presentation.html>
 
 ## Data Retrieval
 
