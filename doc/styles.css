@@ -1,0 +1,85 @@
+/* =========================================================
+   METABRIC Presentation Theme — Clean Academic Dark Mode
+   ========================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --r-background-color: #0b1120;      /* Deep midnight slate */
+  --r-main-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --r-main-font-size: 28px;
+  --r-main-color: #e2e8f0;            /* Soft crisp white-gray */
+  --r-heading-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --r-heading-color: #38bdf8;         /* Clinical sky-blue accent */
+  --r-heading-text-transform: none;
+  --r-heading-font-weight: 700;
+  --r-link-color: #7dd3fc;
+  --r-link-color-hover: #bae6fd;
+  --r-selection-background-color: #0284c7;
+}
+
+/* Base slide canvas */
+.reveal-viewport,
+.reveal {
+  background: radial-gradient(circle at top right, #162238 0%, #0b1120 65%);
+  color: var(--r-main-color);
+  font-family: var(--r-main-font);
+}
+
+.reveal .slides section {
+  text-align: left;
+  padding: 16px 28px;
+}
+
+/* ---------------------------------------------------------
+   Title Slide Styling
+   --------------------------------------------------------- */
+.reveal .slides section.title-slide,
+.reveal .slides section#title-slide {
+  text-align: left;
+  border-left: 5px solid #38bdf8;
+  padding-left: 36px;
+}
+
+.reveal h1.title {
+  font-size: 1.85em;
+  line-height: 1.18;
+  color: #f8fafc;
+  margin-bottom: 0.35em;
+  letter-spacing: -0.02em;
+}
+
+.reveal p.subtitle {
+  font-size: 1.05em;
+  font-weight: 500;
+  color: #38bdf8;
+  margin-bottom: 1.2em;
+}
+
+.reveal .quarto-title-authors {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  font-size: 0.62em;
+  color: #94a3b8;
+  border-top: 1px solid #1e293b;
+  padding-top: 14px;
+}
+
+/* ---------------------------------------------------------
+   Section Headings
+   --------------------------------------------------------- */
+.reveal h2 {
+  font-size: 1.38em;
+  color: #38bdf8;
+  border-bottom: 1px solid #1e293b;
+  padding-bottom: 0.25em;
+  margin-bottom: 0.45em;
+  letter-spacing: -0.015em;
+}
+
+.reveal h3 {
+  font-size: 1.05em;
+  color: #f1f5f9;
+  margin-bottom: 0.35em;
+}
