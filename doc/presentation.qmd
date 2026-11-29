@@ -1,16 +1,16 @@
 ---
 title: "Molecular Subtypes, Tumor Pathology, and Clinical Outcomes in the METABRIC Breast Cancer Cohort"
 subtitle: "R for Bio Data Science, Group 11"
-author: "Bharati Sidambaram s263765
-Jithin Sreeshan s263777
-Maria Ajith s263827
-Pratyush Vasudha Naresh s263766
-Sanjay Karumuri s263774"
+author:
+  - "Bharati Sidambaram (s263765)"
+  - "Jithin Sreeshan (s263777)"
+  - "Maria Ajith (s263827)"
+  - "Pratyush Vasudha Naresh (s263766)"
+  - "Sanjay Karumuri (s263774)"
 format:
   revealjs:
     slide-number: true
     embed-resources: true
-    footer: "R for Bio Data Science 2026"
 ---
 
 ## Background
