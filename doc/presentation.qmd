@@ -1,0 +1,17 @@
+---
+title: ""
+author: "Group 11"
+format:
+  revealjs:
+    slide-number: true
+    embed-resources: true
+---
+
+## Introduction
+
+-   What is METABRIC?
+-   Our question
+
+## Data
+
+-   Where the data comes from
