@@ -11,21 +11,12 @@ library("tidyverse")
 library("janitor")
 library("patchwork")
 library("broom")
-library("curl")
 ```
 
 ## Loading the data
 
 ```{r}
-base_url    <- "https://github.com/"
-target_file <- "rforbiodatascience26/group_11_project/raw/main/data/Breast%20Cancer%20METABRIC.csv"
-output_file <- "data/Breast_Cancer_METABRIC.csv"
-
-curl_download(url = str_c(base_url,
-                          target_file),
-              destfile = output_file)
-
-brca_raw <- read_csv(output_file,
+brca_raw <- read_csv("data/_raw/Breast_Cancer_METABRIC.csv",
                      na = c("", "NA", "N/A", "?", "null"))
 ```
 
@@ -140,8 +131,6 @@ brca <- brca |>
 Creating a new variable how many therapies each patient has received. There are 3 therapies in the data set, hormone therapy, chemotherapy and radio therapy. Each of them are labelled as "Yes" or "No". Yes gives a true value (1) and No gives a false value (0). Adding these 3 will give the number of therapies from 0 to 3. That number is converted using a factor() into an ordered category labelled "None","Single","Double", "Triple". Patients with missing data will be given "NA" instead of "None" to ensure missing data is not confused with no treatment.
 
 ```{r}
-library(tidyverse)
-
 brca <- brca |>
   mutate(
     treatment_n = (chemotherapy == "Yes") +
@@ -262,7 +251,7 @@ plot_df <- brca |>
   drop_na(integrative_cluster, mutation_count, mutation_burden_group) |>
   add_count(integrative_cluster) |>
   mutate(
-    cluster_label = paste0(integrative_cluster, " (n = ", n, ")"),
+    cluster_label = str_c(integrative_cluster, " (n = ", n, ")"),
     cluster_label = fct_reorder(cluster_label, mutation_count, .fun = median)
   )
 
