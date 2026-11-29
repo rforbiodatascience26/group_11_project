@@ -1,17 +1,81 @@
 ---
-title: ""
-author: "Group 11"
+title: "Molecular Subtypes, Tumor Pathology, and Clinical Outcomes in the METABRIC Breast Cancer Cohort"
+subtitle: "R for Bio Data Science, Group 11"
+author: "[Names and student IDs]"
 format:
   revealjs:
     slide-number: true
     embed-resources: true
+    footer: "R for Bio Data Science 2026"
 ---
 
-## Introduction
+## Background
 
--   What is METABRIC?
--   Our question
+-   METABRIC is a Canada-UK breast cancer cohort with clinical and molecular data
+-   Breast cancer is not one disease: molecular subtype and tumour pathology guide treatment and prognosis
+-   \[One sentence on why this matters\]
+
+## Question
+
+How do **molecular subtype**, **tumour pathology** and **patient factors** shape **treatment decisions** and **long-term survival** in the METABRIC breast cancer cohort (n = 2,509)?
+
+-   Subtype: PAM50 subtype, integrative cluster
+-   Pathology: histological type, cellularity, tumour size, laterality
+-   Patient: menopausal state, age at diagnosis
 
 ## Data
 
--   Where the data comes from
+-   METABRIC dataset (Curtis et al. 2012), downloaded from Kaggle
+-   2,509 patients, 34 clinical and genomic variables
+-   Not analysis-ready: a typo in a label, categories stored as numbers, missing values
+
+## Data pipeline
+
+![](images/flowchart.png){fig-align="center" width="90%"}
+
+## Key decisions
+
+-   **Missing values kept:** each analysis drops only the NAs in the variables it uses
+-   **Dropped `sex` and `cancer_type`:** almost constant, so uninformative
+-   **New variables:** receptor profile, treatment burden, mutation burden, survival event
+-   **PAM50 "NC" excluded from models:** \[your reason\]
+
+## Pathology and the surgery decision
+
+![](../results/04_key_plot_1.png){fig-align="center" width="75%"}
+
+-   Mastectomy is more common than breast-conserving surgery in every group
+-   Highest in ILC; cellularity shows no clear trend
+
+## Subtype and menopause shape hormone therapy
+
+![](../results/05_key_plot_2.png){fig-align="center" width="75%"}
+
+-   Most used in HR+/HER2-, least in triple-negative
+-   More common after menopause in all groups
+
+## Subtype and survival
+
+![](../results/06_key_plot_3.png){fig-align="center" width="75%"}
+
+-   Older age raises the odds of death in every subtype
+-   Mutation count matters little, except in normal-like tumours
+-   Treatment burden is linked to lower odds of death in LumA
+
+## Biological insight
+
+-   Treatment decisions follow receptor biology: hormone therapy tracks hormone-receptor status
+-   Age is a consistent predictor of survival across subtypes
+-   Mutation count does not separate the integrative clusters
+-   \[One line tying these back to the question\]
+
+## Limitations and conclusion
+
+-   Logistic regression ignores follow-up time (censoring)
+-   Treatment is not randomised, so the LumA result may reflect confounding
+-   Small subtype groups and missing data
+-   **Take-home:** \[one sentence\]
+
+::: smaller
+References: Curtis et al. 2012; \[Kaggle dataset page\]
+:::
