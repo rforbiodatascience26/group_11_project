@@ -56,3 +56,7 @@ src/*.dll
 
 # Project data (not stored on GitHub)
 data/
+data/_raw/
+data/_raw/Breast_Cancer_METABRIC.csv
+data/brca_clean.csv
+data/brca_augment.csv
