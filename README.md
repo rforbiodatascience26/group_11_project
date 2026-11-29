@@ -35,4 +35,24 @@ distributed via cBioPortal.
 
 ## How To Run 
 
-## Declaration of AI Use 
+## Declaration of AI Use
+
+**Tools:** Claude (Sonnet 5.5), Gemini (Gemini 4 Hydrogen) and ChatGPT
+(GPT-5.6 Luna), via their web chat interfaces. Members used different
+combinations, and versions may have varied between members and sessions.
+
+**Purpose:** Clarifying project requirements, discussing data quality
+and cleaning decisions for the METABRIC dataset, and refining the
+project and README wording.
+
+**Scope:** Heavy use for clarification and fine-tuning, mainly planning,
+structure and documentation. No AI was used to write code. All R code
+was written by the group.
+
+**Verification:** We checked suggestions against the project
+description, FAQ, checklist and style guide, and verified data issues
+ourselves in R.
+
+**Impact:** AI helped resolve doubts faster and shaped our planning and
+documentation. All data decisions were made by the group, and we can
+justify each one.
