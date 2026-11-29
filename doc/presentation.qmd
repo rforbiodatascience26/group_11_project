@@ -1,5 +1,5 @@
 ---
-title: "From Subtypes to Survival: Clinical & Genomic Patterns in METABRIC"
+title: "Molecular Subtypes, Tumor Pathology, and Clinical Outcomes in the METABRIC Breast Cancer Cohort"
 subtitle: "R for Bio Data Science, Group 11"
 author:
   - "Bharati Sidambaram (s263765)"
@@ -57,21 +57,21 @@ shape treatment decisions and long-term survival (n = 2,509)?**
 
 ## Mutation burden across integrative clusters
 
-![](../results/05_key_plot_3.png){fig-align="center" width="70%"}
+![](../results/06_key_plot_3.png){fig-align="center" width="70%"}
 
 - Mutation counts are similar across clusters
 - No cluster stands out as genomically unstable
 
 ## Tumour laterality and severity
 
-![](../results/05_key_plot_4.png){fig-align="center" width="70%"}
+![](../results/07_key_plot_6.png){fig-align="center" width="70%"}
 
 - Left-sided tumours show slightly higher mortality; the difference is small
 - Tumour size looks nearly identical on both sides
 
 ## Predictors of mortality by subtype
 
-![](../results/06_key_plot_5.png){fig-align="center" width="70%"}
+![](../results/08_key_plot_7.png){fig-align="center" width="70%"}
 
 - Older age raises the odds of death in every subtype
 - Mutation count matters little, except in normal-like tumours
