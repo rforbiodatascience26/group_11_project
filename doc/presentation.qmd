@@ -1,5 +1,5 @@
 ---
-title: "Molecular Subtypes, Tumor Pathology, and Clinical Outcomes in the METABRIC Breast Cancer Cohort"
+title: "From Subtypes to Survival: Clinical & Genomic Patterns in METABRIC"
 subtitle: "R for Bio Data Science, Group 11"
 author:
   - "Bharati Sidambaram (s263765)"
