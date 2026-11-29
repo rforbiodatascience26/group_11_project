@@ -16,7 +16,8 @@ library("broom")
 ## Loading the data
 
 ```{r}
-brca_raw <- read_csv("data/_raw/Breast_Cancer_METABRIC.csv",
+
+brca_raw <- read_csv("../data/Breast_Cancer_METABRIC.csv",
                      na = c("", "NA", "N/A", "?", "null"))
 ```
 
@@ -71,7 +72,7 @@ brca |> summarise(across(everything(), ~ sum(is.na(.)))) |>
 ## Writing a new clean csv
 
 ```{r}
-write_csv(brca, "data/brca_clean.csv")
+write_csv(brca, "../data/brca_clean.csv")
 ```
 
 ```{r}
