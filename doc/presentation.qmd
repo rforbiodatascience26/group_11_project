@@ -11,75 +11,89 @@ format:
   revealjs:
     slide-number: true
     embed-resources: true
+    css: styles.css
 ---
 
-## Background
+## Background and question
 
--   METABRIC is a Canada-UK breast cancer cohort with clinical and molecular data
--   Breast cancer is not one disease: molecular subtype and tumour pathology guide treatment and prognosis
--   \[One sentence on why this matters\]
+- METABRIC: Canada-UK breast cancer cohort with clinical and
+  molecular data
+- Subtype and tumour pathology guide treatment and prognosis
+- Subtypes respond differently to therapy, so linking them to treatment
+  choices and survival can inform better decisions
 
-## Question
-
-How do **molecular subtype**, **tumour pathology** and **patient factors** shape **treatment decisions** and **long-term survival** in the METABRIC breast cancer cohort (n = 2,509)?
-
--   Subtype: PAM50 subtype, integrative cluster
--   Pathology: histological type, cellularity, tumour size, laterality
--   Patient: menopausal state, age at diagnosis
+**How do molecular subtype, tumour pathology and patient factors
+shape treatment decisions and long-term survival (n = 2,509)?**
 
 ## Data
 
--   METABRIC dataset (Curtis et al. 2012), downloaded from Kaggle
--   2,509 patients, 34 clinical and genomic variables
--   Not analysis-ready: a typo in a label, categories stored as numbers, missing values
+- METABRIC (Curtis et al. 2012), downloaded from Kaggle
+- 2,509 patients, 34 clinical and genomic variables
+- Not analysis-ready: a typo in a label, categories stored as numbers,
+  missing values
 
-## Data pipeline
+## Pipeline and key decisions
 
-![](images/flowchart.png){fig-align="center" width="90%"}
+![](images/flowchart.png){fig-align="center" width="85%"}
 
-## Key decisions
-
--   **Missing values kept:** each analysis drops only the NAs in the variables it uses
--   **Dropped `sex` and `cancer_type`:** almost constant, so uninformative
--   **New variables:** receptor profile, treatment burden, mutation burden, survival event
--   **PAM50 "NC" excluded from models:** \[your reason\]
+- Missing values kept; each analysis drops only the NAs it needs
+- `sex` and `cancer_type` dropped (almost constant)
+- PAM50 "NC" (not classified) excluded from models: only 6 patients,
+  too few for stable estimates
 
 ## Pathology and the surgery decision
 
-![](../results/04_key_plot_1.png){fig-align="center" width="75%"}
+![](../results/04_key_plot_1.png){fig-align="center" width="70%"}
 
--   Mastectomy is more common than breast-conserving surgery in every group
--   Highest in ILC; cellularity shows no clear trend
+- Mastectomy is more common than breast-conserving surgery in every group
+- Highest in ILC; cellularity shows no clear trend
 
-## Subtype and menopause shape hormone therapy
+## Hormone therapy follows receptor biology
 
-![](../results/05_key_plot_2.png){fig-align="center" width="75%"}
+![](../results/05_key_plot_2.png){fig-align="center" width="70%"}
 
--   Most used in HR+/HER2-, least in triple-negative
--   More common after menopause in all groups
+- Most used in HR+/HER2-, least in triple-negative
+- More common after menopause in all groups
 
-## Subtype and survival
+## Mutation burden across integrative clusters
 
-![](../results/06_key_plot_3.png){fig-align="center" width="75%"}
+![](../results/05_key_plot_3.png){fig-align="center" width="70%"}
 
--   Older age raises the odds of death in every subtype
--   Mutation count matters little, except in normal-like tumours
--   Treatment burden is linked to lower odds of death in LumA
+- Mutation counts are similar across clusters
+- No cluster stands out as genomically unstable
+
+## Tumour laterality and severity
+
+![](../results/05_key_plot_4.png){fig-align="center" width="70%"}
+
+- Left-sided tumours show slightly higher mortality; the difference is small
+- Tumour size looks nearly identical on both sides
+
+## Predictors of mortality by subtype
+
+![](../results/06_key_plot_5.png){fig-align="center" width="70%"}
+
+- Older age raises the odds of death in every subtype
+- Mutation count matters little, except in normal-like tumours
+- Treatment burden is linked to lower odds of death in LumA
 
 ## Biological insight
 
--   Treatment decisions follow receptor biology: hormone therapy tracks hormone-receptor status
--   Age is a consistent predictor of survival across subtypes
--   Mutation count does not separate the integrative clusters
--   \[One line tying these back to the question\]
+- Treatment decisions follow receptor biology
+- Age is a consistent predictor of survival across subtypes
+- Mutation count and tumour side do not separate patients clearly
+- Overall, receptor biology shapes treatment choices, while age is the
+  clearest predictor of survival
 
 ## Limitations and conclusion
 
--   Logistic regression ignores follow-up time (censoring)
--   Treatment is not randomised, so the LumA result may reflect confounding
--   Small subtype groups and missing data
--   **Take-home:** \[one sentence\]
+- Logistic regression ignores follow-up time (censoring)
+- Treatment is not randomised, so the LumA result may reflect confounding
+- Small subtype groups and missing data
+- **Take-home:** treatment follows receptor biology, and age, not
+  mutation count, is the clearest survival predictor across subtypes
 
-::: smaller
-References: Curtis et al. 2012; \[Kaggle dataset page\]
+::: {.smaller}
+References: Curtis C, et al. (2012) Nature 486:346-352. Breast Cancer
+METABRIC dataset, Kaggle.
 :::
