@@ -64,9 +64,6 @@ treatment decisions and long-term survival (n = 2,509)?**
 -   Highest in HR+/HER2- (\~48% pre-menopause, \~75% post-menopause) and
     lowest in triple-negative, with post-menopausal rates higher across
     the board
-
-<!-- -->
-
 -   Hormone therapy targets estrogen receptors, and post-menopausal
     patients often get aromatase inhibitors as standard care after
     menopause
@@ -77,9 +74,6 @@ treatment decisions and long-term survival (n = 2,509)?**
 
 -   Median mutation counts sit around 4–5 across all clusters on a log
     scale, with no group standing out
-
-<!-- -->
-
 -   METABRIC clusters are shaped more by copy-number changes than point
     mutation counts
 
@@ -90,9 +84,6 @@ treatment decisions and long-term survival (n = 2,509)?**
 -   Survival looks nearly the same on both sides (only a tiny \~2–3%
     difference in disease mortality), and tumour size distributions
     match closely
-
-<!-- -->
-
 -   Side of the tumour doesn't really drive severity or growth here
 
 ## Predictors of mortality by subtype
@@ -102,9 +93,6 @@ treatment decisions and long-term survival (n = 2,509)?**
 -   Older age raises mortality odds in every subtype; mutation count
     mostly hovers around 1 (except a slight bump in normal-like); higher
     treatment burden links to lower odds in LumA
-
-<!-- -->
-
 -   Age captures general frailty and overall deaths (not just cancer),
     while the LumA pattern likely reflects healthier patients tolerating
     more treatments
