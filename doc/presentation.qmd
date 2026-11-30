@@ -46,8 +46,11 @@ treatment decisions and long-term survival (n = 2,509)?**
 
 ## Pipeline
 
-![](images/flowchart.png){fig-align="center" height="260px"}
-![](images/inputfiles.png){fig-align="center" height="260px"}
+::: {layout-ncol=2}
+![](images/flowchart.png)
+
+![](images/inputfiles.png)
+:::
 
 ## Pathology and the surgery decision
 
