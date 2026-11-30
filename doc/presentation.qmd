@@ -19,97 +19,97 @@ editor:
 
 ## Background and question
 
--   METABRIC: Canada-UK breast cancer cohort with clinical and molecular
-    data
--   Subtype and tumour pathology guide treatment and prognosis
--   Subtypes respond differently to therapy, so linking them to
-    treatment choices and survival can inform better decisions
+- METABRIC: Canada-UK breast cancer cohort with clinical and molecular
+  data
+- Subtype and tumour pathology guide treatment and prognosis
+- Subtypes respond differently to therapy, so linking them to treatment
+  choices and survival can inform better decisions
 
 **How do molecular subtype, tumour pathology and patient factors shape
 treatment decisions and long-term survival (n = 2,509)?**
 
 ## Data
 
--   METABRIC (Curtis et al. 2012), downloaded from Kaggle
--   2,509 patients, 34 clinical and genomic variables
--   Not analysis-ready: a typo in a label, categories stored as numbers,
-    missing values
+- METABRIC (Curtis et al. 2012), downloaded from Kaggle
+- 2,509 patients, 34 clinical and genomic variables
+- Not analysis-ready: a typo in a label, categories stored as numbers,
+  missing values
 
 ## Pipeline and key decisions
 
 ![](images/flowchart.png){fig-align="center" width="85%"}
 
--   Missing values kept; each analysis drops only the NAs it needs
--   `sex` and `cancer_type` dropped (almost constant)
--   PAM50 "NC" (not classified) excluded from models: only 6 patients,
-    too few for stable estimates
+- Missing values kept; each analysis drops only the NAs it needs
+- `sex` and `cancer_type` dropped (almost constant)
+- PAM50 "NC" (not classified) excluded from models: only 6 patients, too
+  few for stable estimates
 
 ## Pathology and the surgery decision
 
 ![](../results/04_key_plot_1.png){fig-align="center" width="70%"}
 
--   Mastectomy is around 55–72% in every group, and highest in lobular
-    cancer (ILC) across all cellularity levels
--   Lobular cancer grows in thin, spread-out strands rather than a neat
-    lump, so clear margins are harder to get without taking the whole
-    breast
+- Mastectomy is around 55–72% in every group, and highest in lobular
+  cancer (ILC) across all cellularity levels
+- Lobular cancer grows in thin, spread-out strands rather than a neat
+  lump, so clear margins are harder to get without taking the whole
+  breast
 
 ## Hormone therapy follows receptor biology
 
 ![](../results/05_key_plot_2.png){fig-align="center" width="70%"}
 
--   Highest in HR+/HER2- (\~48% pre-menopause, \~75% post-menopause) and
-    lowest in triple-negative, with post-menopausal rates higher across
-    the board
--   Hormone therapy targets estrogen receptors, and post-menopausal
-    patients often get aromatase inhibitors as standard care after
-    menopause
+- Highest in HR+/HER2- (\~48% pre-menopause, \~75% post-menopause) and
+  lowest in triple-negative, with post-menopausal rates higher across
+  the board
+- Hormone therapy targets estrogen receptors, and post-menopausal
+  patients often get aromatase inhibitors as standard care after
+  menopause
 
 ## Mutation burden across integrative clusters
 
 ![](../results/06_key_plot_3.png){fig-align="center" width="70%"}
 
--   Median mutation counts sit around 4–5 across all clusters on a log
-    scale, with no group standing out
--   METABRIC clusters are shaped more by copy-number changes than point
-    mutation counts
+- Median mutation counts sit around 4–5 across all clusters on a log
+  scale, with no group standing out
+- METABRIC clusters are shaped more by copy-number changes than point
+  mutation counts
 
 ## Tumour laterality and severity
 
 ![](../results/07_key_plot_6.png){fig-align="center" width="70%"}
 
--   Survival looks nearly the same on both sides (only a tiny \~2–3%
-    difference in disease mortality), and tumour size distributions
-    match closely
--   Side of the tumour doesn't really drive severity or growth here
+- Disease mortality rate differs by \~2–3%, and tumour size
+  distributions match closely
+- Tumour laterality does not appear to relate to severity or tumour size
+  in this dataset
 
 ## Predictors of mortality by subtype
 
 ![](../results/08_key_plot_7.png){fig-align="center" width="70%"}
 
--   Older age raises mortality odds in every subtype; mutation count
-    mostly hovers around 1 (except a slight bump in normal-like); higher
-    treatment burden links to lower odds in LumA
--   Age captures general frailty and overall deaths (not just cancer),
-    while the LumA pattern likely reflects healthier patients tolerating
-    more treatments
+- Older age raises mortality odds in every subtype; mutation count
+  mostly hovers around 1 (except a slight bump in normal-like); higher
+  treatment burden links to lower odds in LumA
+- Age captures general frailty and overall deaths (not just cancer),
+  while the LumA pattern likely reflects healthier patients tolerating
+  more treatments
 
 ## Biological insight
 
--   Treatment decisions follow receptor biology
--   Age is a consistent predictor of survival across subtypes
--   Mutation count and tumour side do not separate patients clearly
--   Overall, receptor biology shapes treatment choices, while age is the
-    clearest predictor of survival
+- Treatment decisions follow receptor biology
+- Age is a consistent predictor of survival across subtypes
+- Mutation count and tumour side do not separate patients clearly
+- Overall, receptor biology shapes treatment choices, while age is the
+  clearest predictor of survival
 
 ## Limitations and conclusion
 
--   Logistic regression ignores follow-up time (censoring)
--   Treatment is not randomised, so the LumA result may reflect
-    confounding
--   Small subtype groups and missing data
--   **Take-home:** treatment follows receptor biology, and age, not
-    mutation count, is the clearest survival predictor across subtypes
+- Logistic regression ignores follow-up time (censoring)
+- Treatment is not randomised, so the LumA result may reflect
+  confounding
+- Small subtype groups and missing data
+- **Take-home:** treatment follows receptor biology, and age, not
+  mutation count, is the clearest survival predictor across subtypes
 
 ::: smaller
 References: Curtis C, et al. (2012) Nature 486:346-352. Breast Cancer
