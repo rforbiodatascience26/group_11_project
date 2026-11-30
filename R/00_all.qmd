@@ -315,7 +315,7 @@ p_size <- brca |>
                outlier.shape = NA) +
   labs(x = "Tumor laterality",
        y = "Tumor size (mm)",
-       title = "B. tumor size by tumor side")
+       title = "B. Tumor size by tumor side")
 
 p_size
 ```
