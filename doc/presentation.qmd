@@ -34,15 +34,15 @@ treatment decisions and long-term survival (n = 2,509)?**
 -   2,509 patients, 34 clinical and genomic variables
 -   Not analysis-ready: a typo in a label, categories stored as numbers,
     missing values
-
-## Pipeline and key decisions
-
-![](images/flowchart.png){fig-align="center" width="85%"}
-
 -   Missing values kept; each analysis drops only the NAs it needs
 -   `sex` and `cancer_type` dropped (almost constant)
 -   PAM50 "NC" (not classified) excluded from models: only 6 patients,
     too few for stable estimates
+    
+## Pipeline
+
+![](images/flowchart.png){fig-align="center" width="85%"}
+
 
 ## Pathology and the surgery decision
 
