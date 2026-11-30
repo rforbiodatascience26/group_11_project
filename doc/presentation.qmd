@@ -46,7 +46,7 @@ treatment decisions and long-term survival (n = 2,509)?**
 
 ## Pipeline
 
-::: {layout-ncol=2}
+::: {layout="[58, 42]" layout-valign="center"}
 ![](images/flowchart.png)
 
 ![](images/inputfiles.png)
