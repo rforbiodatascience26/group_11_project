@@ -30,7 +30,7 @@ treatment decisions and long-term survival (n = 2,509)?**
 
 ## Data
 
-<<<<<<< HEAD
+
 - METABRIC (Curtis et al. 2012), downloaded from Kaggle
 - 2,509 patients, 34 clinical and genomic variables
 - Not analysis-ready: a typo in a label, categories stored as numbers,
@@ -44,7 +44,7 @@ treatment decisions and long-term survival (n = 2,509)?**
 - `sex` and `cancer_type` dropped (almost constant)
 - PAM50 "NC" (not classified) excluded from models: only 6 patients, too
   few for stable estimates
-=======
+
 -   METABRIC (Curtis et al. 2012), downloaded from Kaggle
 -   2,509 patients, 34 clinical and genomic variables
 -   Not analysis-ready: a typo in a label, categories stored as numbers,
@@ -56,9 +56,8 @@ treatment decisions and long-term survival (n = 2,509)?**
     
 ## Pipeline
 
-![](images/flowchart.png){fig-align="center" width="85%"}
-
->>>>>>> d8e526852175d1a2baa9bd236cef0de0fcc4a028
+![](images/flowchart.png){fig-align="center" width="75%"}
+![](images/inputfiles.png){fig-align="center" width="75%"}
 
 ## Pathology and the surgery decision
 
